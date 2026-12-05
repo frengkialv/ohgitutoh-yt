@@ -1,0 +1,24 @@
+VIDEO      : out/cara-kerja-ac.mp4
+THUMBNAIL  : out/thumbnail-ac.png
+
+JUDUL
+Freon AC Gak Perlu Diisi Ulang? Ini Cara Kerja AC Sebenarnya ❄️
+
+Alternatif:
+- AC Ternyata Gak Bikin Dingin! Begini Cara Kerjanya
+- Kenapa AC Bisa Dingin? Ternyata Ini Rahasianya
+
+DESKRIPSI
+AC ternyata tidak "membuat" dingin. AC memindahkan panas dari dalam ruangan ke luar. 🌬️
+
+Di video ini:
+❄️ Evaporator: freon menguap dan menyerap panas dari udara ruangan
+⚙️ Kompresor: freon dimampatkan jadi gas panas bertekanan tinggi
+🔥 Kondensor: panasnya dibuang ke luar, freon kembali cair
+🔄 Katup ekspansi: tekanan turun, lalu siklusnya berulang
+
+Fakta penting: freon (refrigeran) berputar di sistem tertutup, jadi tidak habis terpakai. Kalau AC kurang dingin, bersihkan filternya dulu. Kalau freon berkurang, berarti ada kebocoran. Tambal dulu kebocorannya, jangan cuma diisi ulang.
+
+Punya pertanyaan "kok bisa gitu ya?" lainnya? Tulis di komentar!
+
+#shorts #carakerjaac #freon #sains #edukasi #ohgitutoh

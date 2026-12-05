@@ -1,0 +1,10 @@
+{
+  "01-pembuka": "Pernah penasaran, kenapa AC bisa bikin ruangan dingin? Rahasianya, AC tidak membuat dingin, tapi memindahkan panas.",
+  "02-dua-unit": "AC punya unit dalam dan unit luar, yang terhubung pipa berisi refrigeran, atau biasa disebut freon.",
+  "03-evaporator": "Di unit dalam, freon menguap di evaporator dan menyerap panas dari udara ruangan. Kipas lalu meniupkan udara yang sudah sejuk.",
+  "04-kompresor": "Freon yang kini berupa gas mengalir ke unit luar. Kompresor memampatkannya hingga panas dan bertekanan tinggi.",
+  "05-kondensor": "Di kondensor, panas itu dibuang ke udara luar. Freon pun mendingin, dan kembali menjadi cair.",
+  "06-siklus": "Katup ekspansi menurunkan tekanannya, lalu freon kembali ke unit dalam. Siklus ini terus berulang.",
+  "07-mitos-freon": "Ingat, freon tidak habis terpakai, karena berputar di sistem tertutup. Jadi, freon tidak perlu diisi ulang, kecuali ada kebocoran.",
+  "08-penutup": "Kalau AC kurang dingin, bersihkan filternya dulu. Kalau freon berkurang, tambal kebocorannya, jangan cuma diisi ulang."
+}

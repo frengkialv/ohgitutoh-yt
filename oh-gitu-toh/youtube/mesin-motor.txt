@@ -1,0 +1,36 @@
+VIDEO      : out/mesin-motor.mp4   (salinan untuk upload: out/mesin-motor-upload.mp4)
+THUMBNAIL  : out/thumbnail-mesin-motor.png
+SUARA      : ElevenLabs, suara bawaan "Liam", model eleven_v3 (akun paket GRATIS)
+
+PENTING: suara dibuat dengan paket gratis ElevenLabs. Syarat paket gratis: tidak boleh komersial,
+dan judul video WAJIB mencantumkan "elevenlabs.io" atau "11.ai". Karena itu judul di bawah sudah
+memuat "11.ai". Kalau nanti upgrade ke paket berbayar dan narasinya dibuat ulang, bagian itu boleh dihapus.
+
+JUDUL
+Bensin Kok Bisa Bikin Motor Ngebut? Cara Kerja Mesin Motor 🏍️ (suara: 11.ai)
+
+Alternatif:
+- Cara Kerja Mesin Motor: Dari Bensin Jadi Tenaga (suara: 11.ai)
+- Ada Ledakan di Dalam Mesin Motormu! (suara: 11.ai)
+
+DESKRIPSI
+Bensin itu cuma cairan, tapi kok bisa bikin motor ngebut? Ternyata di dalam mesinnya ada ledakan kecil, puluhan kali setiap detik! 🏍️💥
+
+Di video ini:
+⛽ Mesin butuh 3 bahan: bensin, udara, dan percikan api
+💨 Udara disedot lewat saringan udara, injektor menyemprotkan bensin jadi kabut halus
+⚖️ Takarannya sekitar 15 gram udara untuk setiap 1 gram bensin
+⬇️ Langkah hisap: piston turun menghisap campuran
+⬆️ Langkah kompresi: piston naik memadatkan campuran
+⚡ Koil menaikkan listrik aki 12 volt jadi belasan ribu volt untuk percikan busi
+🔥 Langkah usaha: campuran terbakar, memuai, dan mendorong piston
+💨 Langkah buang: sisa gas keluar lewat knalpot
+⚙️ Kruk as mengubah gerak naik-turun jadi putaran roda. Di 6.000 rpm, langkah usaha terjadi 50 kali per detik!
+
+Catatan: penjelasan ini untuk mesin motor 4-tak satu silinder berinjeksi, yang umum di Indonesia. Angka tegangan koil dan takaran campuran adalah nilai kira-kira; tiap motor bisa berbeda.
+
+Suara narasi: ElevenLabs (elevenlabs.io).
+
+Punya pertanyaan "kok bisa gitu ya?" lainnya? Tulis di komentar!
+
+#shorts #motor #mesinmotor #otomotif #sains #edukasi #ohgitutoh

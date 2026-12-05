@@ -1,0 +1,13 @@
+# Dependencies and build output
+node_modules/
+dist/
+out/
+
+# Secrets (ElevenLabs API key lives in oh-gitu-toh/.env)
+.env
+.env.*
+
+# OS / temp
+.DS_Store
+Thumbs.db
+**/sumber/narasi-raw/**/.tmp-*
