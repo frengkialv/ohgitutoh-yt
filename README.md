@@ -8,6 +8,6 @@ Source for the "Oh Gitu Toh!" YouTube channel: short animated explainers in Indo
 | `channel-branding/` | Channel icon, banner and channel description. |
 | `.claude/skills/` | Remotion skills used by Claude Code in this project. |
 
-Not in the repo: `node_modules/`, rendered videos in `out/` (re-render them with `npx remotion render`), and `.env` (holds `ELEVENLABS_API_KEY`).
+Rendered videos and thumbnails are in `oh-gitu-toh/out/` and `channel-branding/out/`. Not in the repo: `node_modules/` and `.env` (holds `ELEVENLABS_API_KEY`).
 
 Setup: `cd oh-gitu-toh && npm install && npx remotion studio`.

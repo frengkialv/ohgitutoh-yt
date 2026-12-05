@@ -1,7 +1,6 @@
-# Dependencies and build output
+# Dependencies and build output (rendered videos in out/ ARE committed)
 node_modules/
 dist/
-out/
 
 # Secrets (ElevenLabs API key lives in oh-gitu-toh/.env)
 .env
