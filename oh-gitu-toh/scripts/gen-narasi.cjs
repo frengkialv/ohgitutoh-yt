@@ -20,6 +20,8 @@ const ffmpeg = ffmpegArg || 'node_modules/@remotion/compositor-win32-x64-msvc/ff
 const {MsEdgeTTS, OUTPUT_FORMAT} = require(path.join(ttsDir, 'node_modules', 'msedge-tts'));
 
 const SPEED = 1.5;
+// Optional: NARASI_VOICE=id-ID-ArdiNeural (male) as a fallback when ElevenLabs is out of credits.
+const VOICE = process.env.NARASI_VOICE || 'id-ID-GadisNeural';
 const root = path.join(__dirname, '..');
 const lines = JSON.parse(fs.readFileSync(path.join(__dirname, 'narasi', `${video}.json`), 'utf8'));
 const rawDir = path.join(root, 'sumber', 'narasi-raw', video);
@@ -30,10 +32,12 @@ const timingDir = path.join(root, 'sumber', 'narasi-timing', video);
   fs.mkdirSync(rawDir, {recursive: true});
   fs.mkdirSync(outDir, {recursive: true});
   fs.mkdirSync(timingDir, {recursive: true});
-  for (const [name, text] of Object.entries(lines)) {
-    if (only && name !== only) continue;
+  for (const [name, rawText] of Object.entries(lines)) {
+    if (name.startsWith('_') || (only && name !== only)) continue;
+    // eleven_v3 audio tags such as [excited] are not spoken by Edge TTS: drop them.
+    const text = rawText.replace(/\[[a-z ]+\]\s*/g, '');
     const tts = new MsEdgeTTS();
-    await tts.setMetadata('id-ID-GadisNeural', OUTPUT_FORMAT.AUDIO_24KHZ_96KBITRATE_MONO_MP3, {wordBoundaryEnabled: true});
+    await tts.setMetadata(VOICE, OUTPUT_FORMAT.AUDIO_24KHZ_96KBITRATE_MONO_MP3, {wordBoundaryEnabled: true});
     const tmp = fs.mkdtempSync(path.join(rawDir, '.tmp-'));
     const {audioFilePath, metadataFilePath} = await tts.toFile(tmp, text, {rate: '-6%'});
     // Offsets are in 100ns ticks of the normal-speed audio; divide by SPEED for the 1.5× file.

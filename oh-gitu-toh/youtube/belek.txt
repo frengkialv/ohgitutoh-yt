@@ -1,0 +1,34 @@
+VIDEO      : out/belek.mp4   (salinan untuk upload: out/belek-upload.mp4)
+THUMBNAIL  : out/thumbnail-belek.png
+SUARA      : ElevenLabs, suara bawaan "Liam", model eleven_v3
+
+PENTING: kalau akun ElevenLabs masih paket GRATIS, syaratnya: tidak boleh komersial, dan judul video WAJIB
+mencantumkan "elevenlabs.io" atau "11.ai". Karena itu judul di bawah memuat "11.ai". Kalau akunnya sudah
+berbayar (dan narasi dibuat saat berbayar), bagian itu boleh dihapus.
+
+JUDUL
+Kenapa Bangun Tidur Ada Belek di Pojok Mata? 👁️ (suara: 11.ai)
+
+Alternatif:
+- Belek Itu Sebenarnya Apa? Ini Penjelasannya (suara: 11.ai)
+- Kotoran Mata Saat Bangun Tidur, Dari Mana Asalnya? (suara: 11.ai)
+
+DESKRIPSI
+Pernah bangun tidur dan ada kotoran kering di pojok mata? Itu namanya belek. Tapi sebenarnya belek itu apa, dan kenapa selalu ngumpul di pojok? 👁️
+
+Di video ini:
+💧 Mata selalu dilapisi air mata tipis: ada lapisan minyak, air, dan lendir
+😉 Saat bangun, kita berkedip belasan kali per menit, dan tiap kedipan menyapu debu, sel mati, dan lendir ke pojok dalam mata
+👃 Kotoran itu lalu dibuang lewat saluran air mata yang tembus ke hidung
+😴 Saat tidur kita tidak berkedip, jadi kotorannya tidak tersapu dan menumpuk
+↙️ Sisa air mata menggiringnya ke pojok dalam mata, dekat lubang saluran air mata
+🌙 Semalaman airnya menguap, sisanya mengering dan mengeras: jadilah belek!
+⚠️ Belek sedikit itu normal. Kalau kuning/hijau, banyak, dan mata merah atau gatal, bisa jadi tanda infeksi: periksa ke dokter
+
+Catatan: video ini untuk pengetahuan umum, bukan pengganti saran dokter. Jumlah kedipan tiap orang berbeda-beda.
+
+Suara narasi: ElevenLabs (elevenlabs.io).
+
+Punya pertanyaan "kok bisa gitu ya?" lainnya? Tulis di komentar!
+
+#shorts #belek #mata #kesehatan #tubuhmanusia #sains #faktaunik #edukasi #ohgitutoh

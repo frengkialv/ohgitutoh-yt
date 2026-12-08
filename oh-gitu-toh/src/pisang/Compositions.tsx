@@ -9,6 +9,10 @@ import {Pembuka} from './scenes/Pembuka';
 import {Penutup} from './scenes/Penutup';
 import {Tandan} from './scenes/Tandan';
 import {Thumbnail} from './Thumbnail';
+import {withWatermark} from '../shared/logo';
+
+// The channel logo sits on top of every frame of the finished video (see src/shared/logo.tsx).
+const PisangDenganLogo = withWatermark(Pisang);
 
 const shorts = {fps: 30, width: 1080, height: 1920} as const;
 
@@ -25,7 +29,7 @@ const scenes = [
 export const PisangCompositions: React.FC = () => {
   return (
     <Folder name="Pisang">
-      <Composition id="Pisang" component={Pisang} durationInFrames={TOTAL_FRAMES} {...shorts} />
+      <Composition id="Pisang" component={PisangDenganLogo} durationInFrames={TOTAL_FRAMES} {...shorts} />
       <Still id="Pisang-Thumbnail" component={Thumbnail} width={1080} height={1920} />
       <Folder name="Adegan">
         {scenes.map(({id, component, key}) => (

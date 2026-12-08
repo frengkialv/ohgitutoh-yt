@@ -1,0 +1,18 @@
+{
+  "_config": {
+    "engine": "elevenlabs",
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "voice_name": "Liam (premade)",
+    "model_id": "eleven_v3",
+    "language_code": "id",
+    "tempo": 1.3
+  },
+  "01-pembuka": "[curious] Pernah lewat di bawah jalan tol layang? Jalannya melayang di atas jalan raya, tapi lalu lintas di bawahnya tetap jalan. [mischievously] Gimana cara bangunnya, ya? Dan siapa yang punya idenya? [excited] Yuk, kita bongkar!",
+  "02-pilar": "Pertama, tiang pancang ditanam dalam-dalam ke tanah sebagai pondasi. Di atasnya dibangun pilar beton yang tinggi, tepat di tengah jalan, berjajar setiap beberapa puluh meter.",
+  "03-masalah": "Masalahnya, di atas pilar harus ada lengan beton yang melintang, namanya pier head. Kalau dicor langsung melintang, cetakannya menutup jalan di bawah. [mischievously] Jakarta bisa macet total!",
+  "04-penemu": "Tahun delapan puluhan, insinyur asal Bali, Tjokorda Raka Sukawati, menemukan jalan keluarnya. Idenya datang saat ia mendongkrak mobil Mercedes miliknya. Di lantai garasi yang licin berminyak, mobil seberat itu bisa berputar dengan mudah, berporos di dongkrak.",
+  "05-putar": "Jadi, lengan beton dicor dulu sejajar jalan, supaya lalu lintas tetap lancar. Di bawahnya ada dua piringan beton. Oli dipompa ke celah di antara keduanya, sampai beton seberat sekitar empat ratus delapan puluh ton itu terangkat sedikit. [excited] Lalu, diputar sembilan puluh derajat!",
+  "06-sosrobahu": "Presiden Soeharto menamai teknik ini Sosrobahu, artinya seribu bahu. Dipakai untuk delapan puluh lima lengan beton di tol Cawang sampai Tanjung Priok, lalu dipakai juga di Filipina, Malaysia, Thailand, dan Singapura.",
+  "07-girder": "Setelah lengannya terpasang, giliran girder, yaitu balok beton panjang yang dibuat di pabrik. Girder diangkat dengan crane atau mesin peluncur, lalu diletakkan dari pilar ke pilar. Di atasnya dicor lantai beton, lalu diaspal.",
+  "08-penutup": "Jadi, tol layang dibangun dari pondasi, pilar, lengan beton yang diputar ala Sosrobahu, lalu girder dan aspal. Dan idenya berawal dari dongkrak mobil! [excited] Oh, gitu toh!"
+}

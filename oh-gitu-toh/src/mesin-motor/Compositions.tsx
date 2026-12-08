@@ -10,6 +10,10 @@ import {Pembuka} from './scenes/Pembuka';
 import {Penutup} from './scenes/Penutup';
 import {TigaBahan} from './scenes/TigaBahan';
 import {Thumbnail} from './Thumbnail';
+import {withWatermark} from '../shared/logo';
+
+// The channel logo sits on top of every frame of the finished video (see src/shared/logo.tsx).
+const MesinMotorDenganLogo = withWatermark(MesinMotor);
 
 const shorts = {fps: 30, width: 1080, height: 1920} as const;
 
@@ -27,7 +31,7 @@ const scenes = [
 export const MesinMotorCompositions: React.FC = () => {
   return (
     <Folder name="MesinMotor">
-      <Composition id="MesinMotor" component={MesinMotor} durationInFrames={TOTAL_FRAMES} {...shorts} />
+      <Composition id="MesinMotor" component={MesinMotorDenganLogo} durationInFrames={TOTAL_FRAMES} {...shorts} />
       <Still id="Motor-Thumbnail" component={Thumbnail} width={1080} height={1920} />
       <Folder name="Adegan">
         {scenes.map(({id, component, key}) => (

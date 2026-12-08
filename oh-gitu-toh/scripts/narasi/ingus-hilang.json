@@ -1,0 +1,18 @@
+{
+  "_config": {
+    "engine": "elevenlabs",
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "voice_name": "Liam (premade)",
+    "model_id": "eleven_v3",
+    "language_code": "id",
+    "tempo": 1.3
+  },
+  "01-pembuka": "[curious] Waktu pilek, ingus mengalir terus, seperti keran bocor. Tapi setelah minum obat, ingusnya berhenti. Lho, ingusnya pergi ke mana? Disedot balik ke dalam kepala? [excited] Yuk, kita cari tahu!",
+  "02-lendir": "Ingus sebenarnya adalah lendir: campuran air, protein lengket bernama musin, garam, dan antibodi. Hidung kita membuatnya setiap hari, bahkan saat sehat, setidaknya seratus mililiter sehari. Tugasnya, menangkap debu dan kuman sebelum masuk ke paru-paru.",
+  "03-tertelan": "Lalu, ke mana lendir itu biasanya pergi? Di dalam hidung ada rambut-rambut super halus bernama silia. Rambut ini terus mengayun, menyapu lendir ke belakang tenggorokan. Lalu, tanpa sadar, kita menelannya! Di lambung, asam yang kuat menghancurkan kuman yang terperangkap.",
+  "04-banjir": "Saat pilek, virus menyerang lapisan hidung. Tubuh membunyikan alarm, dan melepaskan zat seperti histamin. Pembuluh darah di hidung merembeskan cairan, dan kelenjar lendir kerja lembur. Silia kewalahan, akhirnya ingus meluber keluar lewat lubang hidung. Kalau warnanya kehijauan, itu tanda sel darah putih sedang bertempur.",
+  "05-obat": "Nah, obat pilek biasanya berisi antihistamin, misalnya klorfeniramin, atau C T M. Obat ini menghalangi sinyal yang menyuruh kelenjar membuat lendir. Ibaratnya, kerannya dikecilkan. Ada juga dekongestan, yang mengecilkan pembuluh darah yang bengkak, jadi hidung terasa lega.",
+  "06-kemana": "[excited] Jadi, ingusnya ke mana? Ingus yang sudah ada, tetap disapu silia ke tenggorokan, lalu tertelan seperti biasa. Ingus baru, sebagian besar tidak jadi dibuat, cairannya tetap di dalam pembuluh darah. Dan sisa yang tertinggal di hidung, mengering, lalu jadi upil!",
+  "07-ingat": "Tapi ingat, obat pilek tidak membunuh virusnya, hanya meredakan gejala. Yang menyembuhkan adalah sistem kekebalan tubuh, biasanya dalam tujuh sampai sepuluh hari. Obat ini juga bisa bikin ngantuk dan mulut kering. Jadi, baca aturan pakainya, dan kalau pilek tak kunjung sembuh atau demam tinggi, periksa ke dokter.",
+  "08-penutup": "Jadi, ingus tidak disedot balik ke kepala. Yang sudah ada tetap tertelan, dan obat membuat hidung berhenti membuat lendir berlebih. Kerannya dikecilkan, bukan banjirnya dipindahkan! [excited] Oh, gitu toh!"
+}

@@ -10,6 +10,10 @@ import {Sayap} from './scenes/Sayap';
 import {SayapRaksasa} from './scenes/SayapRaksasa';
 import {Tekanan} from './scenes/Tekanan';
 import {Thumbnail} from './Thumbnail';
+import {withWatermark} from '../shared/logo';
+
+// The channel logo sits on top of every frame of the finished video (see src/shared/logo.tsx).
+const PesawatDenganLogo = withWatermark(Pesawat);
 
 const shorts = {fps: 30, width: 1080, height: 1920} as const;
 
@@ -27,7 +31,7 @@ const scenes = [
 export const PesawatCompositions: React.FC = () => {
   return (
     <Folder name="Pesawat">
-      <Composition id="Pesawat" component={Pesawat} durationInFrames={TOTAL_FRAMES} {...shorts} />
+      <Composition id="Pesawat" component={PesawatDenganLogo} durationInFrames={TOTAL_FRAMES} {...shorts} />
       <Still id="Pesawat-Thumbnail" component={Thumbnail} width={1080} height={1920} />
       <Folder name="Adegan">
         {scenes.map(({id, component, key}) => (

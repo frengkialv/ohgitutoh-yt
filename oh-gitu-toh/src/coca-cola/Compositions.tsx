@@ -10,6 +10,10 @@ import {Pembuka} from './scenes/Pembuka';
 import {Penutup} from './scenes/Penutup';
 import {Sepi} from './scenes/Sepi';
 import {Thumbnail} from './Thumbnail';
+import {withWatermark} from '../shared/logo';
+
+// The channel logo sits on top of every frame of the finished video (see src/shared/logo.tsx).
+const CocaColaDenganLogo = withWatermark(CocaCola);
 
 const shorts = {fps: 30, width: 1080, height: 1920} as const;
 
@@ -27,7 +31,7 @@ const scenes = [
 export const CocaColaCompositions: React.FC = () => {
   return (
     <Folder name="Coca-Cola">
-      <Composition id="CocaCola" component={CocaCola} durationInFrames={TOTAL_FRAMES} {...shorts} />
+      <Composition id="CocaCola" component={CocaColaDenganLogo} durationInFrames={TOTAL_FRAMES} {...shorts} />
       <Still id="Coca-Thumbnail" component={Thumbnail} width={1080} height={1920} />
       <Folder name="Adegan">
         {scenes.map(({id, component, key}) => (

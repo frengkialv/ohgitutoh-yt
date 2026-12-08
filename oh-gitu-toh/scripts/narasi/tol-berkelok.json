@@ -1,0 +1,18 @@
+{
+  "_config": {
+    "engine": "elevenlabs",
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "voice_name": "Liam (premade)",
+    "model_id": "eleven_v3",
+    "language_code": "id",
+    "tempo": 1.3
+  },
+  "01-pembuka": "[curious] Pernah sadar nggak, jalan tol sering dibuat berkelok, padahal tanahnya datar? Kenapa nggak lurus aja, kan lebih dekat? [mischievously] Ternyata, jalan yang lurus terus itu justru berbahaya. [excited] Yuk, kita cari tahu!",
+  "02-hipnosis": "Di jalan lurus yang panjang, pemandangan hampir nggak berubah, setir pun nyaris nggak digerakkan. Otak jadi bosan, lalu masuk mode autopilot. Namanya highway hypnosis, atau hipnosis jalan raya.",
+  "03-microsleep": "Dari situ, gampang muncul microsleep: tertidur sepersekian detik sampai sepuluh detik, tanpa sadar. [serious] Di kecepatan seratus kilometer per jam, tertidur empat detik saja, mobil melaju lebih dari seratus meter tanpa kendali!",
+  "04-data": "Dan ini bukan cuma teori. Menurut Badan Pengatur Jalan Tol, delapan puluh tujuh persen kecelakaan di jalan tol disebabkan faktor pengemudi. Karena jalannya, kurang dari satu persen. Tahun dua ribu dua puluh satu, empat puluh empat persen kecelakaan di tol Jasa Marga adalah kecelakaan tunggal.",
+  "05-cipali": "Contohnya Tol Cipali. Kata investigator KNKT, jalannya serba ideal, mulus, dan nyaman. [mischievously] Justru karena serba terbaik itu, banyak pengemudi jadi lengah dan terlena.",
+  "06-aturan": "Makanya, ada aturannya. Pedoman Bina Marga menyebut, bagian jalan yang lurus sebaiknya habis ditempuh dalam dua setengah menit, supaya pengemudi nggak kelelahan. Untuk jalan arteri di daerah datar, maksimal sekitar tiga kilometer, lalu dibuat tikungan.",
+  "07-tikungan": "Tikungannya dibuat landai, dengan jari-jari yang besar, jadi tetap aman dilewati dengan kencang. Tapi cukup untuk bikin mata dan tangan terus bekerja, sehingga otak tetap waspada. Dan tikungan tajam nggak boleh muncul mendadak setelah jalan lurus yang panjang.",
+  "08-penutup": "Sebagai pembanding, jalan lurus terpanjang di dunia ada di Arab Saudi: dua ratus empat puluh kilometer tanpa belokan! Jadi, tol berkelok itu bukan salah desain, tapi supaya kamu tetap melek. Kalau ngantuk, istirahat di rest area, ya. [excited] Oh, gitu toh!"
+}

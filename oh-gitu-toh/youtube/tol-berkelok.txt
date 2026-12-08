@@ -1,0 +1,41 @@
+VIDEO      : out/tol-berkelok.mp4   (salinan untuk upload: out/tol-berkelok-upload.mp4)
+THUMBNAIL  : out/thumbnail-tol-berkelok.png  (juga .jpg)
+SUARA      : ElevenLabs, suara bawaan "Liam", model eleven_v3
+
+PENTING: kalau akun ElevenLabs masih paket GRATIS, syaratnya: tidak boleh komersial, dan judul video WAJIB
+mencantumkan "elevenlabs.io" atau "11.ai". Karena itu judul di bawah memuat "11.ai". Kalau akunnya sudah
+berbayar (dan narasi dibuat saat berbayar), bagian itu boleh dihapus.
+
+JUDUL
+Kenapa Jalan Tol Dibuat Berkelok, Nggak Lurus Aja? 🛣️ (suara: 11.ai)
+
+Alternatif:
+- Jalan Tol Lurus Terus Itu Bahaya! Ini Alasannya (suara: 11.ai)
+- Tol Berkelok Bukan Salah Desain, Tapi Biar Kamu Nggak Ngantuk (suara: 11.ai)
+
+DESKRIPSI
+Padahal tanahnya datar, kenapa jalan tol sering dibuat berkelok? Bukannya lurus lebih dekat? Ternyata jalan yang lurus terus justru berbahaya. 🛣️
+
+Di video ini:
+😴 Highway hypnosis: di jalan lurus yang monoton, otak bosan dan masuk "mode autopilot"
+💤 Microsleep: tertidur sepersekian detik sampai 10 detik tanpa sadar. Di 100 km/jam, 4 detik = ±111 meter tanpa kendali
+📊 Data BPJT: 87% kecelakaan di jalan tol karena faktor pengemudi, 12,5% kendaraan, kurang dari 1% karena jalannya
+📊 Jasa Marga: sepanjang 2021, 44% kecelakaan di tol Jasa Marga adalah kecelakaan tunggal
+🛣️ Tol Cipali: menurut investigator KNKT, jalannya serba ideal sampai banyak pengemudi lengah dan terlena
+📏 Pedoman Bina Marga: bagian lurus sebaiknya habis ditempuh ≤ 2,5 menit (jalan arteri datar maks. ±3.000 m)
+↪️ Solusinya tikungan landai berjari-jari besar: aman dilewati, tapi bikin mata dan tangan tetap bekerja
+🌍 Rekor jalan lurus terpanjang di dunia: Highway 10, Arab Saudi, 240 km tanpa belokan
+
+Sumber:
+- BPJT & Jasa Marga, dikutip detikFinance, 25 Nov 2021 ("Ternyata Ini Biang Kerok Banyak Kecelakaan Terjadi di Jalan Tol")
+- Ahmad Wildan, Senior Investigator KNKT, dikutip detikOto, 5 Apr 2024 ("Tol Cipali Sering Bikin Pengemudi Terlena")
+- Tata Cara Perencanaan Geometrik Jalan Antar Kota, Direktorat Jenderal Bina Marga, 1997 (bagian "panjang bagian lurus")
+- Guinness World Records: Longest straight road (Highway 10, Arab Saudi, 240 km)
+
+Catatan: ilustrasi disederhanakan. Tikungan juga dipengaruhi kontur tanah, lahan, dan biaya. Kalau mengantuk saat menyetir, berhentilah di rest area dan istirahat.
+
+Suara narasi: ElevenLabs (elevenlabs.io).
+
+Punya pertanyaan "kok bisa gitu ya?" lainnya? Tulis di komentar!
+
+#shorts #jalantol #microsleep #highwayhypnosis #keselamatan #mudik #tolcipali #faktaunik #edukasi #ohgitutoh

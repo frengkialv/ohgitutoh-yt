@@ -1,0 +1,40 @@
+VIDEO      : out/crane-memanjat.mp4   (salinan untuk upload: out/crane-memanjat-upload.mp4)
+THUMBNAIL  : out/thumbnail-crane-memanjat.png  (juga .jpg)
+SUARA      : ElevenLabs, suara bawaan "Liam", model eleven_v3
+
+PENTING: kalau akun ElevenLabs masih paket GRATIS, syaratnya: tidak boleh komersial, dan judul video WAJIB
+mencantumkan "elevenlabs.io" atau "11.ai". Karena itu judul di bawah memuat "11.ai". Kalau akunnya sudah
+berbayar (dan narasi dibuat saat berbayar), bagian itu boleh dihapus.
+
+JUDUL
+Kok Tower Crane Tiba-Tiba Tinggi? Ternyata Dia Memanjat Sendiri! 🏗️ (suara: 11.ai)
+
+Alternatif:
+- Siapa yang Mengangkat Tower Crane Setinggi Itu? (suara: 11.ai)
+- Cara Tower Crane Memanjat Gedung, Segmen demi Segmen (suara: 11.ai)
+
+DESKRIPSI
+Minggu lalu tower crane-nya masih pendek, sekarang sudah menjulang. Padahal nggak ada crane lain yang lebih tinggi untuk mengangkatnya. Jadi gimana caranya? 🏗️
+
+Di video ini:
+🧱 Fondasi dulu: tanah diteliti, dibuat fondasi beton tebal, lalu kaki crane dibaut ke fondasi
+🚚 Perakitan awal dibantu crane mobile: tiang (mast) dari segmen baja, lalu kepala crane: unit putar, kabin operator, lengan panjang (jib), lengan pendek dengan beban penyeimbang beton
+🔧 Rahasianya: climbing frame, rangka baja yang memeluk bagian atas tiang, lengkap dengan silinder hidrolik. Bebannya bisa sampai ±100 ton, tergantung jenis crane
+1️⃣ Crane mengangkat sendiri segmen tiang yang baru
+2️⃣ Hidrolik mendorong kepala crane naik sampai terbuka celah
+3️⃣ Segmen baru diselipkan ke celah itu, lalu dibaut. Ulangi terus!
+⚠️ Memanjat hanya saat angin tenang (batasnya ditentukan pabrikan), dan selama memanjat crane tidak boleh berputar. Tiang yang tinggi diikat ke gedung
+🏙️ Di Burj Khalifa, crane bekerja di ketinggian lebih dari 700 m. Saat dibongkar, crane melepas sendiri segmen tiangnya, lalu crane kecil di lantai 159 membongkarnya dan mengoper potongannya ke crane di lantai 99, baru ke tanah
+
+Sumber:
+- HSE (Health and Safety Executive, Inggris), discussion paper tentang climbing frame tower crane, diberitakan Cranes Today, 1 Mar 2003 ("HSE alert on tower crane climbing frames")
+- Rilis pers Emaar, 10 Nov 2009, via Zawya ("Burj Dubai enters final leg of construction with dismantling of high-altitude cranes")
+- Good News From Indonesia, 15 Feb 2022 ("Sering Terlihat di Jalan, Bagaimana Cara Membangun Tower Crane?")
+
+Catatan: ilustrasi disederhanakan dan tidak berskala. Detail prosedur memanjat berbeda-beda antar merek dan jenis crane; ikuti manual pabrikan dan aturan K3 setempat.
+
+Suara narasi: ElevenLabs (elevenlabs.io).
+
+Punya pertanyaan "kok bisa gitu ya?" lainnya? Tulis di komentar!
+
+#shorts #towercrane #crane #konstruksi #gedung #teknik #sains #faktaunik #edukasi #ohgitutoh

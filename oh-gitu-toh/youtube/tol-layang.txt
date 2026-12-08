@@ -1,0 +1,33 @@
+VIDEO      : out/tol-layang.mp4   (salinan untuk upload: out/tol-layang-upload.mp4)
+THUMBNAIL  : out/thumbnail-tol-layang.png
+SUARA      : ElevenLabs, suara bawaan "Liam", model eleven_v3
+
+PENTING: kalau akun ElevenLabs masih paket GRATIS, syaratnya: tidak boleh komersial, dan judul video WAJIB
+mencantumkan "elevenlabs.io" atau "11.ai". Karena itu judul di bawah memuat "11.ai". Kalau akunnya sudah
+berbayar (dan narasi dibuat saat berbayar), bagian itu boleh dihapus.
+
+JUDUL
+Cara Bangun Tol Layang Tanpa Bikin Macet: Teknik Sosrobahu 🇮🇩 (suara: 11.ai)
+
+Alternatif:
+- Beton 480 Ton Diputar Pakai Oli? Ini Teknik Sosrobahu (suara: 11.ai)
+- Ide Tol Layang Ini Datang dari Dongkrak Mobil! (suara: 11.ai)
+
+DESKRIPSI
+Jalan tol layang melayang di atas jalan raya, tapi lalu lintas di bawahnya tetap jalan. Gimana cara bangunnya, dan siapa yang punya idenya? 🏗️
+
+Di video ini:
+🔩 Tiang pancang ditanam dalam ke tanah sebagai pondasi, lalu pilar beton dibangun di tengah jalan
+🚧 Masalahnya: lengan beton melintang (pier head) kalau dicor langsung melintang, cetakannya menutup jalan
+💡 Insinyur asal Bali, Tjokorda Raka Sukawati, dapat ide saat mendongkrak mobilnya di lantai garasi yang berminyak
+🔄 Lengan beton dicor sejajar jalan, lalu diangkat sedikit dengan oli bertekanan di antara dua piringan beton, dan diputar 90 derajat
+🇮🇩 Presiden Soeharto menamainya Sosrobahu ("seribu bahu"). Dipakai di tol Cawang–Tanjung Priok, lalu juga di Filipina, Malaysia, Thailand, dan Singapura
+🏗️ Terakhir: girder dipasang dari pilar ke pilar, lantai beton dicor, lalu diaspal
+
+Catatan: ilustrasi disederhanakan. Metode pemasangan tiap proyek tol layang bisa berbeda (misalnya crane, launcher gantry, atau beton segmental).
+
+Suara narasi: ElevenLabs (elevenlabs.io).
+
+Punya pertanyaan "kok bisa gitu ya?" lainnya? Tulis di komentar!
+
+#shorts #tollayang #sosrobahu #teknik #konstruksi #infrastruktur #indonesia #faktaunik #edukasi #ohgitutoh

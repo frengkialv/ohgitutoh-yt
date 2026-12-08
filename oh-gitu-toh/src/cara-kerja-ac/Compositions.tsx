@@ -10,13 +10,17 @@ import {Pembuka} from './scenes/Pembuka';
 import {Penutup} from './scenes/Penutup';
 import {Siklus} from './scenes/Siklus';
 import {Thumbnail} from './Thumbnail';
+import {withWatermark} from '../shared/logo';
+
+// The channel logo sits on top of every frame of the finished video (see src/shared/logo.tsx).
+const CaraKerjaACDenganLogo = withWatermark(CaraKerjaAC);
 
 const shorts = {fps: 30, width: 1080, height: 1920} as const;
 
 export const CaraKerjaACCompositions: React.FC = () => {
   return (
     <Folder name="Cara-Kerja-AC">
-      <Composition id="CaraKerjaAC" component={CaraKerjaAC} durationInFrames={TOTAL_FRAMES} {...shorts} />
+      <Composition id="CaraKerjaAC" component={CaraKerjaACDenganLogo} durationInFrames={TOTAL_FRAMES} {...shorts} />
       <Still id="AC-Thumbnail" component={Thumbnail} width={1080} height={1920} />
       <Folder name="Adegan">
         <Composition

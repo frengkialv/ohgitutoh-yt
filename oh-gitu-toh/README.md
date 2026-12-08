@@ -11,9 +11,18 @@ its own folder in Remotion Studio.
 | Pesawat | `src/pesawat/` | `Pesawat` | `out/pesawat.mp4` |
 | Pisang | `src/pisang/` | `Pisang` | `out/pisang.mp4` |
 | Mesin motor | `src/mesin-motor/` | `MesinMotor` | `out/mesin-motor.mp4` |
+| Perbatasan Papua | `src/perbatasan-papua/` | `PerbatasanPapua` | `out/perbatasan-papua.mp4` |
+| Belek (kotoran mata) | `src/belek/` | `Belek` | `out/belek.mp4` |
+| Tol layang (Sosrobahu) | `src/tol-layang/` | `TolLayang` | `out/tol-layang.mp4` |
+| Kenapa tol berkelok (microsleep) | `src/tol-berkelok/` | `TolBerkelok` | `out/tol-berkelok.mp4` |
+| Lemak keluar lewat mana | `src/lemak-hilang/` | `LemakHilang` | `out/lemak-hilang.mp4` |
+| Tower crane memanjat | `src/crane-memanjat/` | `CraneMemanjat` | `out/crane-memanjat.mp4` |
+| Ingus hilang setelah minum obat | `src/ingus-hilang/` | `IngusHilang` | `out/ingus-hilang.mp4` |
+| Apa yang terjadi di tubuh saat kena HIV | `src/hiv/` | `Hiv` | `out/hiv.mp4` |
 
-Scene compositions carry the video's prefix (`AC-…`, `Kopi-…`, `Coca-…`, `Pesawat-…`, `Pisang-…`, `Motor-…`) because composition ids must be unique.
-Thumbnails are the `AC-Thumbnail`, `Kopi-Thumbnail`, `Coca-Thumbnail`, `Pesawat-Thumbnail`, `Pisang-Thumbnail` and `Motor-Thumbnail` stills.
+Scene compositions carry the video's prefix (`AC-…`, `Kopi-…`, `Coca-…`, `Pesawat-…`, `Pisang-…`, `Motor-…`, `Papua-…`, `Belek-…`, `Tol-…`, `Kelok-…`, `Lemak-…`, `Crane-…`, `Ingus-…`, `Hiv-…`) because composition ids must be unique.
+Thumbnails are the `AC-Thumbnail`, `Kopi-Thumbnail`, `Coca-Thumbnail`, `Pesawat-Thumbnail`, `Pisang-Thumbnail`, `Motor-Thumbnail`, `Papua-Thumbnail`, `Belek-Thumbnail`, `Tol-Thumbnail`, `Kelok-Thumbnail`, `Lemak-Thumbnail`, `Crane-Thumbnail`, `Ingus-Thumbnail` and `Hiv-Thumbnail` stills.
+Every finished video carries the channel logo at the top (`src/shared/logo.tsx`, `withWatermark`). The logo is also exported as transparent PNGs: `npx remotion still Logo out/logo-ohgitutoh.png` (dark badge) and `npx remotion still Logo-Polos out/logo-ohgitutoh-polos.png` (no badge).
 
 ## Folders
 
@@ -35,6 +44,7 @@ npx remotion still AC-Thumbnail out/thumbnail-ac.png
 
 # Narration: text in scripts/narasi/<video>.json, voice Edge TTS id-ID-GadisNeural (-6%), then 1.5×.
 # Also writes sumber/narasi-timing/<video>/*.json (when each word starts) for timing the animations.
+# Another Edge voice: NARASI_VOICE=id-ID-ArdiNeural (male; used for hiv when the ElevenLabs quota ran out). [tags] are dropped.
 node scripts/gen-narasi.cjs coca-cola <folder containing node_modules/msedge-tts> [ffmpeg] [only-this-line]
 # Or with ElevenLabs (voice, model and tempo in the "_config" block of scripts/narasi/<video>.json;
 # key ELEVENLABS_API_KEY in .env). Raw audio is cached, so re-running after a tempo change costs no credits.
@@ -45,4 +55,12 @@ node scripts/sfx-coca-cola.mjs
 node scripts/sfx-pesawat.mjs
 node scripts/sfx-pisang.mjs
 node scripts/sfx-mesin-motor.mjs
+node scripts/sfx-perbatasan-papua.mjs
+node scripts/sfx-belek.mjs
+node scripts/sfx-tol-layang.mjs
+node scripts/sfx-tol-berkelok.mjs
+node scripts/sfx-lemak-hilang.mjs
+node scripts/sfx-crane-memanjat.mjs
+node scripts/sfx-ingus-hilang.mjs
+node scripts/sfx-hiv.mjs
 ```

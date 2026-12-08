@@ -1,0 +1,39 @@
+VIDEO      : out/lemak-hilang.mp4   (salinan untuk upload: out/lemak-hilang-upload.mp4)
+THUMBNAIL  : out/thumbnail-lemak-hilang.png  (juga .jpg)
+SUARA      : ElevenLabs, suara bawaan "Liam", model eleven_v3
+
+PENTING: kalau akun ElevenLabs masih paket GRATIS, syaratnya: tidak boleh komersial, dan judul video WAJIB
+mencantumkan "elevenlabs.io" atau "11.ai". Karena itu judul di bawah memuat "11.ai". Kalau akunnya sudah
+berbayar (dan narasi dibuat saat berbayar), bagian itu boleh dihapus.
+
+JUDUL
+Lemak yang Dibakar Saat Olahraga Keluar Lewat Mana? Bukan Keringat! 🫁 (suara: 11.ai)
+
+Alternatif:
+- Ternyata Lemak Kita Dibuang Lewat Napas! (suara: 11.ai)
+- Keringat atau Urin? Ke Mana Lemak Pergi Saat Diet (suara: 11.ai)
+
+DESKRIPSI
+Waktu olahraga, lemak dibakar. Tapi lemaknya pergi ke mana? Keluar lewat keringat? Urin? Atau berubah jadi energi? Jawabannya bikin kaget! 🫁
+
+Di video ini:
+❌ Survei terhadap 150 dokter, ahli gizi, dan pelatih kebugaran: lebih dari separuhnya mengira lemak berubah jadi energi atau panas. Padahal massa tidak bisa hilang (hukum kekekalan massa)
+⚛️ Lemak (trigliserida) tersusun dari atom karbon, hidrogen, dan oksigen
+🔥 Saat dibakar, atom-atomnya dirangkai ulang dengan oksigen yang kita hirup. Energinya dipakai tubuh, atomnya harus keluar
+⚖️ Membakar 10 kg lemak butuh 29 kg oksigen, dan menghasilkan 28 kg karbon dioksida + 11 kg air
+🫁 8,4 kg (84%) keluar sebagai karbon dioksida LEWAT NAPAS
+💧 1,6 kg (16%) jadi air, keluar lewat urin, keringat, napas, air mata, dan kotoran
+🏃 Jogging menaikkan laju metabolisme sampai ±7 kali lipat. Satu jam jogging membuang sekitar 40 gram karbon ekstra
+⚠️ Sengaja bernapas cepat-cepat tidak membakar lemak, malah bisa bikin pusing (hiperventilasi)
+
+Sumber:
+- Meerman R, Brown AJ. When somebody loses weight, where does the fat go? BMJ 2014;349:g7257 (doi:10.1136/bmj.g7257)
+- Siaran pers UNSW Sydney, 17 Des 2014 ("When we lose weight, where does the fat go?")
+
+Catatan: ilustrasi disederhanakan. Video ini untuk edukasi, bukan pengganti saran dokter atau ahli gizi. Untuk program menurunkan berat badan, konsultasikan dengan tenaga kesehatan.
+
+Suara narasi: ElevenLabs (elevenlabs.io).
+
+Punya pertanyaan "kok bisa gitu ya?" lainnya? Tulis di komentar!
+
+#shorts #lemak #diet #olahraga #metabolisme #kesehatan #sains #faktaunik #edukasi #ohgitutoh

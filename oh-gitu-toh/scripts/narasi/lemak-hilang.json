@@ -1,0 +1,18 @@
+{
+  "_config": {
+    "engine": "elevenlabs",
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "voice_name": "Liam (premade)",
+    "model_id": "eleven_v3",
+    "language_code": "id",
+    "tempo": 1.3
+  },
+  "01-pembuka": "[curious] Waktu olahraga, lemak di tubuh kita dibakar. Tapi, lemaknya pergi ke mana? Keluar lewat keringat? Lewat urin? Atau berubah jadi energi? [mischievously] Jawabannya bikin kaget. [excited] Yuk, kita cari tahu!",
+  "02-salah-kaprah": "Ternyata, banyak orang salah tebak. Dalam survei terhadap seratus lima puluh dokter, ahli gizi, dan pelatih kebugaran, lebih dari separuhnya menjawab lemak berubah jadi energi atau panas. Padahal itu mustahil, karena massa nggak bisa hilang begitu saja.",
+  "03-atom": "Lemak tersusun dari tiga jenis atom: karbon, hidrogen, dan oksigen. Saat dibakar, atom-atom itu dibongkar, lalu dirangkai ulang dengan oksigen yang kita hirup. Energinya dipakai tubuh, tapi atomnya harus keluar.",
+  "04-reaksi": "Hasilnya cuma dua: karbon dioksida dan air. Contohnya, untuk membakar sepuluh kilogram lemak, tubuh butuh dua puluh sembilan kilogram oksigen. Hasilnya, dua puluh delapan kilogram karbon dioksida, dan sebelas kilogram air.",
+  "05-napas": "[excited] Dan inilah jawabannya: dari sepuluh kilogram lemak itu, delapan koma empat kilogram keluar sebagai karbon dioksida, lewat napas! Artinya, delapan puluh empat persen lemak kita dihembuskan lewat paru-paru.",
+  "06-air": "Sisanya, satu koma enam kilogram, menjadi air. Air inilah yang keluar lewat urin, keringat, napas, air mata, dan kotoran. Jadi, keringat cuma bagian kecil dari cerita.",
+  "07-olahraga": "Lalu kenapa olahraga membantu? Saat jogging, laju metabolisme bisa naik sampai tujuh kali lipat, jadi napas kita membuang lebih banyak karbon. Satu jam jogging membuang sekitar empat puluh gram karbon tambahan. [mischievously] Tapi jangan sengaja napas cepat-cepat, ya. Itu nggak membakar lemak, malah bikin pusing!",
+  "08-penutup": "Jadi, lemak yang dibakar sebagian besar keluar lewat napas sebagai karbon dioksida, dan sisanya jadi air. Kata para peneliti, paru-paru adalah organ utama untuk membuang lemak! [excited] Oh, gitu toh!"
+}

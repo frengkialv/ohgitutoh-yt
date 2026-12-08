@@ -21,6 +21,10 @@ import {PembukaShorts} from './shorts/PembukaShorts';
 import {PenutupShorts} from './shorts/PenutupShorts';
 import {ProsesShorts} from './shorts/ProsesShorts';
 import {Thumbnail} from './Thumbnail';
+import {withWatermark} from '../shared/logo';
+
+// The channel logo sits on top of every frame of the finished video (see src/shared/logo.tsx).
+const KopiLuwakShortsDenganLogo = withWatermark(KopiLuwakShorts);
 
 export const KopiLuwakCompositions: React.FC = () => {
   return (
@@ -36,7 +40,7 @@ export const KopiLuwakCompositions: React.FC = () => {
       />
       <Composition
         id="KopiLuwakShorts"
-        component={KopiLuwakShorts}
+        component={KopiLuwakShortsDenganLogo}
         durationInFrames={2600}
         fps={30}
         width={1080}

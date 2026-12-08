@@ -1,0 +1,19 @@
+{
+  "_config": {
+    "engine": "elevenlabs",
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "voice_name": "Liam (premade)",
+    "model_id": "eleven_v3",
+    "language_code": "id",
+    "tempo": 1.3
+  },
+  "01-pembuka": "[curious] H I V sering disebut virus yang menakutkan. Tapi sebenarnya, apa yang terjadi di dalam tubuh orang yang terkena H I V? Apa yang dia rasakan, dan kenapa berbahaya? [excited] Yuk, kita cari tahu!",
+  "02-komandan": "Tubuh kita punya pasukan pertahanan, yaitu sel darah putih. Salah satu yang paling penting bernama sel C D empat. Ia seperti komandan: saat kuman masuk, ia memberi tahu pasukan lain, siapa yang harus diserang.",
+  "03-serang": "Nah, H I V justru mengincar sang komandan. Virus ini menempel pada sel C D empat, masuk, lalu menyisipkan gennya ke dalam sel. Sel itu berubah jadi pabrik virus, membuat banyak sekali H I V baru, lalu mati. Virus-virus baru itu menyerang komandan berikutnya.",
+  "04-akut": "Dua sampai empat minggu setelah tertular, banyak orang merasa seperti kena flu: demam, sakit tenggorokan, ruam di kulit, kelenjar bengkak, dan badan pegal. Saat itu, jumlah virus di darah sangat tinggi. Tapi gejalanya hilang sendiri, jadi sering dikira flu biasa.",
+  "05-diam": "Setelah itu, datang fase diam. Bertahun-tahun, bahkan bisa sepuluh tahun atau lebih, orangnya terasa sehat. Padahal di dalam, virus terus menghancurkan sel C D empat, sedikit demi sedikit. Dan tanpa pengobatan, virusnya tetap bisa menular ke orang lain.",
+  "06-aids": "Kalau tidak diobati, jumlah sel C D empat terus turun, sampai di bawah dua ratus. Inilah tahap AIDS. Pertahanan tubuh lumpuh, jadi kuman yang biasanya mudah dilawan, bisa menyerang: T B C, radang paru, jamur di mulut, diare berkepanjangan, dan berat badan turun drastis. Inilah bahaya H I V yang sebenarnya.",
+  "07-obat": "[excited] Kabar baiknya, sekarang ada obat bernama A R V. Kalau diminum setiap hari, obat ini menekan virus sampai tidak terdeteksi. Sel C D empat pulih kembali, dan orangnya bisa hidup panjang dan sehat. Virus yang tidak terdeteksi juga tidak menular ke pasangan. Tapi ingat, A R V tidak menyembuhkan, jadi harus diminum seumur hidup.",
+  "08-menular": "H I V menular lewat darah, hubungan seks tanpa pengaman, jarum suntik bergantian, dan dari ibu ke bayi. H I V tidak menular lewat salaman, pelukan, makan bersama, atau gigitan nyamuk. Satu-satunya cara untuk tahu adalah tes H I V. Di Indonesia, tes dan obat A R V bisa didapat gratis di fasilitas kesehatan pemerintah, seperti puskesmas.",
+  "09-penutup": "Jadi, H I V berbahaya karena diam-diam melumpuhkan komandan pertahanan tubuh. Tapi kalau dites lebih awal dan minum obat teratur, orang dengan H I V bisa hidup sehat. Jauhi virusnya, bukan orangnya! [excited] Oh, gitu toh!"
+}

@@ -1,0 +1,39 @@
+VIDEO      : out/hiv.mp4   (salinan untuk upload: out/hiv-upload.mp4, CRF 26, 7,6 MB)
+THUMBNAIL  : out/thumbnail-hiv.png  (juga .jpg)
+LINK       : https://youtube.com/shorts/TmfJRnbkFsw  (publik, 8 Des 2026)
+SUARA      : Microsoft Edge TTS "id-ID-ArdiNeural" (kuota ElevenLabs habis pada 8 Des 2026, jadi bukan suara Liam)
+CATATAN    : sesuai aturan channel, judul dan deskripsi tidak menyebut AI/ElevenLabs.
+
+JUDUL
+Apa yang Terjadi di Tubuh Saat Kena HIV? 🦠
+
+Alternatif:
+- HIV Diam-Diam Melumpuhkan "Komandan" Tubuhmu
+- Kenapa HIV Berbahaya? Ini yang Terjadi di Dalam Tubuh
+
+DESKRIPSI
+HIV sering disebut virus yang menakutkan. Tapi sebenarnya, apa yang terjadi di dalam tubuh orang yang terkena HIV? Apa yang dirasakan, dan kenapa berbahaya? 🦠
+
+Di video ini:
+🛡️ Sel CD4 adalah salah satu sel darah putih terpenting, "komandan" yang memberi tahu pasukan pertahanan tubuh siapa yang harus diserang
+🎯 HIV mengincar sel CD4: menempel, masuk, menyisipkan gennya, mengubah sel jadi pabrik virus, lalu sel itu mati
+🤒 Fase akut: 2–4 minggu setelah tertular, banyak orang merasakan gejala mirip flu (demam, sakit tenggorokan, ruam, kelenjar bengkak, pegal). Jumlah virus di darah sangat tinggi, tapi gejalanya hilang sendiri
+🤫 Fase kronis ("diam"): bisa bertahun-tahun, bahkan 10 tahun atau lebih, terasa sehat, padahal sel CD4 terus berkurang. Tanpa pengobatan, tetap bisa menular
+⚠️ AIDS: kalau tidak diobati, CD4 turun di bawah 200 sel/mm³. Pertahanan tubuh lumpuh, infeksi oportunistik seperti TBC, radang paru, jamur di mulut, dan diare berkepanjangan bisa menyerang, berat badan turun drastis
+💊 Kabar baik: obat ARV yang diminum setiap hari menekan virus sampai tidak terdeteksi, sel CD4 pulih, dan orang dengan HIV bisa hidup panjang dan sehat. Virus yang tidak terdeteksi tidak menular ke pasangan lewat hubungan seksual (Tak Terdeteksi = Tak Menular). ARV tidak menyembuhkan, jadi diminum seumur hidup
+🔬 HIV menular lewat darah, hubungan seks tanpa pengaman, jarum suntik bergantian, dan dari ibu ke bayi. TIDAK menular lewat salaman, pelukan, makan bersama, atau gigitan nyamuk
+✅ Satu-satunya cara untuk tahu adalah tes HIV. Di Indonesia, tes HIV dan obat ARV bisa didapat gratis di fasilitas kesehatan pemerintah seperti puskesmas
+
+Jauhi virusnya, bukan orangnya! ❤️
+
+Sumber:
+- HIV.gov, "Acute and Chronic HIV" dan "Symptoms of HIV"
+- CDC, "About HIV" dan "HIV Treatment as Prevention"
+- NIH HIVinfo, "The Stages of HIV Infection"
+- Kementerian Kesehatan RI, "HIV Ada Obatnya, ARV Gratis dari Pemerintah"
+
+Catatan: ilustrasi disederhanakan. Video ini untuk edukasi, BUKAN pengganti saran dokter. Kalau merasa berisiko, lakukan tes HIV dan konsultasikan ke dokter atau puskesmas terdekat. Layanan HIV bersifat rahasia.
+
+Punya pertanyaan "kok bisa gitu ya?" lainnya? Tulis di komentar!
+
+#shorts #hiv #aids #kesehatan #sains #edukasi #sistemimun #faktaunik #ohgitutoh

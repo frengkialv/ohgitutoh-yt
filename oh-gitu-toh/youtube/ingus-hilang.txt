@@ -1,0 +1,36 @@
+VIDEO      : out/ingus-hilang.mp4   (salinan untuk upload: out/ingus-hilang-upload.mp4, CRF 26 agar < 10 MB)
+THUMBNAIL  : out/thumbnail-ingus-hilang.png  (juga .jpg)
+SUARA      : ElevenLabs, suara bawaan "Liam", model eleven_v3
+CATATAN    : atas permintaan pemilik channel (8 Des 2026), judul dan deskripsi tidak menyebut AI/ElevenLabs.
+
+JUDUL
+Minum Obat Pilek, Ingusnya Pergi ke Mana? Bukan ke Otak! 🤧
+
+Alternatif:
+- Ingus Hilang Setelah Minum Obat, Kok Bisa?
+- Ternyata Kita Menelan Ingus Setiap Hari!
+
+DESKRIPSI
+Waktu pilek, ingus mengalir terus. Setelah minum obat, ingusnya berhenti. Lho, ingusnya pergi ke mana? Disedot balik ke kepala? 🤧
+
+Di video ini:
+💧 Ingus = lendir: air, musin (protein lengket), garam, dan antibodi. Hidung membuatnya setiap hari, bahkan saat sehat (perkiraan: setidaknya ±100 mL sehari)
+🧹 Rambut halus bernama silia menyapu lendir ke belakang tenggorokan, lalu kita menelannya tanpa sadar. Asam lambung menghancurkan kuman yang terperangkap
+🦠 Saat pilek, virus menyerang lapisan hidung. Tubuh melepaskan zat seperti histamin, pembuluh darah merembeskan cairan, kelenjar lendir kerja lembur, silia kewalahan → ingus meluber keluar
+🟢 Ingus kehijauan = tanda sel darah putih sedang bertempur (warnanya dari enzim sel darah putih), belum tentu karena bakteri
+💊 Antihistamin (misalnya klorfeniramin/CTM) menghalangi sinyal yang menyuruh kelenjar membuat lendir: "kerannya dikecilkan". Dekongestan mengecilkan pembuluh darah yang bengkak, jadi hidung lega
+❓ Jadi ingusnya ke mana? Yang sudah ada tetap tertelan, yang baru sebagian besar tidak jadi dibuat (cairannya tetap di pembuluh darah), sisanya mengering jadi upil!
+⚠️ Obat pilek tidak membunuh virus, hanya meredakan gejala. Yang menyembuhkan sistem kekebalan tubuh, biasanya dalam 7–10 hari. Efek samping bisa berupa ngantuk dan mulut kering
+
+Sumber:
+- The Conversation, "Health Check: what you need to know about mucus and phlegm"
+- Eccles R. Understanding the symptoms of the common cold and influenza. Lancet Infect Dis 2005;5:718–725
+- MedlinePlus (NIH), "Chlorpheniramine"
+- CDC, "Common Colds: Protect Yourself and Others"
+- Live Science, "Why is snot green?"
+
+Catatan: ilustrasi disederhanakan. Video ini untuk edukasi, BUKAN pengganti saran dokter atau apoteker. Selalu baca aturan pakai obat. Untuk anak (terutama di bawah 6 tahun), tanyakan ke dokter sebelum memberi obat batuk-pilek. Kalau pilek tak kunjung sembuh, demam tinggi, atau sesak napas, periksa ke dokter.
+
+Punya pertanyaan "kok bisa gitu ya?" lainnya? Tulis di komentar!
+
+#shorts #pilek #ingus #flu #obat #kesehatan #sains #faktaunik #edukasi #ohgitutoh

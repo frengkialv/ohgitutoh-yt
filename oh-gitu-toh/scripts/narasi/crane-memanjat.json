@@ -1,0 +1,18 @@
+{
+  "_config": {
+    "engine": "elevenlabs",
+    "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+    "voice_name": "Liam (premade)",
+    "model_id": "eleven_v3",
+    "language_code": "id",
+    "tempo": 1.3
+  },
+  "01-pembuka": "[curious] Pernah lihat tower crane di proyek gedung? Minggu lalu masih pendek, eh, sekarang sudah menjulang tinggi. Padahal, nggak ada crane lain yang lebih tinggi untuk mengangkatnya. Jadi, gimana caranya? [excited] Yuk, kita cari tahu!",
+  "02-fondasi": "Semuanya dimulai dari bawah. Tanahnya diteliti dulu, lalu dibuat fondasi beton yang tebal. Kaki crane dibaut kuat ke fondasi itu, supaya crane tetap kokoh saat mengangkat beban berton-ton.",
+  "03-rakit": "Di awal, tower crane dirakit dengan bantuan crane mobile. Tiangnya, yang disebut mast, tersusun dari segmen-segmen baja yang ditumpuk dan dibaut. Di puncaknya dipasang kepala crane: unit putar, kabin operator, lengan panjang, dan lengan pendek berisi beban penyeimbang dari beton.",
+  "04-climbing-frame": "[mischievously] Nah, rahasianya ada di sini: climbing frame. Ini rangka baja yang memeluk bagian atas tiang, lengkap dengan silinder hidrolik. Silinder inilah yang mendorong seluruh kepala crane ke atas. Bebannya bisa sampai seratus ton!",
+  "05-langkah": "Begini urutannya. Satu, crane mengangkat sendiri segmen tiang yang baru. Dua, hidrolik mendorong kepala crane naik, sampai terbuka celah. Tiga, segmen baru didorong masuk ke celah itu, lalu dibaut. Ulangi terus, dan crane pun makin tinggi. [excited] Jadi, crane memanjat dengan membangun tiangnya sendiri!",
+  "06-aman": "Tapi ada aturannya. Pemanjatan hanya boleh saat angin tenang, dan selama memanjat, crane nggak boleh berputar. Kalau tiangnya sudah terlalu tinggi, tiang itu diikat ke gedung supaya tetap stabil.",
+  "07-turun": "Lalu, gimana menurunkannya? Di Burj Khalifa, tower crane bekerja di ketinggian lebih dari tujuh ratus meter. Crane itu melepas sendiri segmen tiangnya, lalu crane kecil di lantai seratus lima puluh sembilan membongkarnya, dan mengoper potongannya ke crane di lantai sembilan puluh sembilan, baru ke tanah.",
+  "08-penutup": "Jadi, tower crane bisa tiba-tiba tinggi karena memanjat sendiri: kepalanya didorong naik oleh hidrolik, lalu tiang baru diselipkan di bawahnya, segmen demi segmen. [excited] Oh, gitu toh!"
+}
