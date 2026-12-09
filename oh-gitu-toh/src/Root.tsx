@@ -12,6 +12,8 @@ import {LemakHilangCompositions} from './lemak-hilang/Compositions';
 import {CraneMemanjatCompositions} from './crane-memanjat/Compositions';
 import {IngusHilangCompositions} from './ingus-hilang/Compositions';
 import {HivCompositions} from './hiv/Compositions';
+import {LupaMimpiCompositions} from './lupa-mimpi/Compositions';
+import {DemamCompositions} from './demam/Compositions';
 import {Folder, Still} from 'remotion';
 import {LogoPolosStill, LogoStill} from './shared/logo';
 
@@ -35,6 +37,8 @@ export const RemotionRoot: React.FC = () => {
       <CraneMemanjatCompositions />
       <IngusHilangCompositions />
       <HivCompositions />
+      <LupaMimpiCompositions />
+      <DemamCompositions />
       <Folder name="Logo-Channel">
         <Still id="Logo" component={LogoStill} width={1200} height={320} />
         <Still id="Logo-Polos" component={LogoPolosStill} width={1200} height={320} />

@@ -10,3 +10,7 @@ dist/
 .DS_Store
 Thumbs.db
 **/sumber/narasi-raw/**/.tmp-*
+
+# Local tools (arboTTS clone + its Python venv; see oh-gitu-toh/README.md "ArboTTS")
+tools/
+__pycache__/

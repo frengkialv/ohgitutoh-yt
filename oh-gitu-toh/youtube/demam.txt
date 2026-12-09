@@ -1,0 +1,35 @@
+VIDEO      : out/demam.mp4   (salinan untuk upload: out/demam-upload.mp4, < 10 MB)
+THUMBNAIL  : out/thumbnail-demam.png
+SUARA      : ArboTTS lokal, suara "omar", tempo 1,15
+CATATAN    : sesuai aturan channel, judul dan deskripsi tidak menyebut AI atau mesin suara.
+
+JUDUL
+Saat Demam, Tubuh Sebenarnya Lagi Ngapain? Ternyata Sengaja Dipanaskan! 🤒
+
+Alternatif:
+- Badan Panas Tapi Kok Menggigil? Ini Jawabannya
+- Demam Itu Musuh atau Teman?
+
+DESKRIPSI
+Badan panas, tapi kok malah menggigil kedinginan dan pengin pakai selimut tebal? Sebenarnya, saat demam tubuh kita sedang apa? 🤒
+
+Di video ini:
+🚨 Kuman masuk → sel darah putih melepaskan sitokin, zat pemberi sinyal yang ikut aliran darah sampai ke otak
+🧠 Di otak, hipotalamus bekerja seperti termostat. Sinyal tadi memicu pembentukan prostaglandin E2 (PGE2), yang menaikkan setelan suhu tubuh, misalnya dari 37 °C ke 39 °C
+🥶 Karena setelannya naik, suhu 37 °C terasa terlalu dingin: otot menggigil untuk menghasilkan panas, pembuluh darah di kulit menyempit supaya panas tidak bocor, makanya tangan dan kaki terasa dingin
+🦠 Kenapa sengaja dipanaskan? Sebagian kuman berkembang biak lebih lambat saat suhu naik, sementara sel kekebalan justru makin giat: lebih cepat berkumpul dan lebih sigap menyerang
+🦎 Bukti: tahun 1975, Matthew Kluger dan timnya meneliti iguana gurun. Iguana berdarah dingin, jadi saat sakit mereka "demam" dengan mencari tempat yang lebih panas. Iguana terinfeksi bakteri yang ditaruh di suhu hangat lebih banyak yang selamat dibanding yang dipaksa tetap dingin
+💦 Saat kuman terkendali, setelan termostat kembali ke 37 °C. Tubuh jadi kepanasan, pembuluh darah melebar dan keringat keluar: tanda demam mulai turun
+💊 Obat penurun panas seperti parasetamol bekerja dengan menghambat pembentukan prostaglandin, sehingga setelan termostat ikut turun
+
+Sumber:
+- Evans SS, Repasky EA, Fisher DT. Fever and the thermal regulation of immunity: the immune system feels the heat. Nat Rev Immunol 2015;15:335–349
+- Kluger MJ, Ringler DH, Anver MR. Fever and survival. Science 1975;188(4184):166–168
+- Vaughn LK, Bernheim HA, Kluger MJ. Fever in the lizard Dipsosaurus dorsalis. Nature 1974;252:473–474
+- Dinarello CA. Infection, fever, and exogenous and endogenous pyrogens: some concepts have changed. J Endotoxin Res 2004;10(4):201–222
+
+Catatan: ilustrasi disederhanakan, dan jumlah iguana di gambar hanya ilustrasi. Video ini untuk edukasi, bukan pengganti saran dokter. Segera periksa ke dokter jika demam sangat tinggi, tidak kunjung turun, terjadi pada bayi, atau disertai sesak napas, kejang, ruam, atau penurunan kesadaran.
+
+Punya pertanyaan "kok bisa gitu ya?" lainnya? Tulis di komentar!
+
+#shorts #demam #kesehatan #tubuhmanusia #sains #faktaunik #edukasi #imunitas #ohgitutoh

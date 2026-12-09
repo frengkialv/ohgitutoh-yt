@@ -8,16 +8,17 @@ Explainer Shorts in Indonesian, made with Remotion in `oh-gitu-toh/`. Channel br
    - Never wrap the scene compositions.
    - The logo sits top-centre, so keep scene content clear of the top ~150px.
    - Don't put it at the bottom: the Shorts UI covers that area.
-2. **Narration voice: ElevenLabs "Liam".** Run `node scripts/gen-narasi-elevenlabs.cjs <video>`. The `_config` block in `scripts/narasi/<video>.json` is:
+2. **Narration voice: ArboTTS "omar"**, offline on the CPU. The owner chose it on 2026-12-09, and it replaces ElevenLabs Liam. From `oh-gitu-toh/`, run `../tools/arboTTS/.venv/Scripts/python.exe scripts/gen-narasi-arbotts.py <video>`. The `_config` block in `scripts/narasi/<video>.json` is:
    ```json
-   {"engine": "elevenlabs", "voice_id": "TX3LPaxmHKxFdv7VOQHJ", "voice_name": "Liam (premade)", "model_id": "eleven_v3", "language_code": "id", "tempo": 1.3}
+   {"engine": "arbotts", "speed": 1, "tier": "omar", "tempo": 1.15}
    ```
-   - The key is `ELEVENLABS_API_KEY` in `oh-gitu-toh/.env`. Never print it or commit it.
-   - Write numbers out as words.
-   - Use eleven_v3 tags such as `[curious]` and `[excited]` sparingly.
-   - YouTube title and description must not mention AI: no "(suara: 11.ai)", no "ElevenLabs"/"elevenlabs.io" credit, no "AI" wording. The owner decided this on 2026-12-08.
+   - `tools/` (the arboTTS clone, its venv and models) is git-ignored. If it is missing, run `bash scripts/setup-arbotts.sh` once.
+   - Don't use ElevenLabs or Edge TTS for a new video unless the owner asks. Older videos keep their existing narration.
+   - Write numbers out as words. Commas and full stops make the pauses. `[tags]` are dropped, because ArboTTS has no emotion tags.
+   - Word timings are estimated. Each sentence's start is exact, and words inside a sentence are within about ±0.1 s.
+   - YouTube title and description must not mention AI or the TTS engine: no "(suara: 11.ai)", no ElevenLabs/ArboTTS credit, no "AI" wording. The owner decided this on 2026-12-08.
 3. **The opening always ends with "Yuk, kita cari tahu!"**, exactly this phrase.
-   - Narration: end `01-pembuka` with `[excited] Yuk, kita cari tahu!`.
+   - Narration: end `01-pembuka` with `Yuk, kita cari tahu!` as its own sentence.
    - Screen: show it as the last chip of the Pembuka scene, timed to the word "Yuk".
 
 ## How a video is built

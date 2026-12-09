@@ -1,0 +1,37 @@
+VIDEO      : out/lupa-mimpi.mp4   (salinan untuk upload: out/lupa-mimpi-upload.mp4, < 10 MB)
+THUMBNAIL  : out/thumbnail-lupa-mimpi.png
+SUARA      : ArboTTS lokal, suara "omar", tempo 1,15
+CATATAN    : sesuai aturan channel, judul dan deskripsi tidak menyebut AI atau mesin suara.
+
+JUDUL
+Kenapa Kita Cepat Lupa Mimpi? Ternyata Otak Sengaja Menghapusnya! 💭
+
+Alternatif:
+- Bangun Tidur, Mimpinya Hilang. Kok Bisa?
+- Mimpi Itu Ada, Tapi Kenapa Tidak Ingat?
+
+DESKRIPSI
+Bangun tidur masih ingat mimpi seru, tapi lima menit kemudian hilang begitu saja. Kenapa ya mimpi gampang banget dilupakan? 💭
+
+Di video ini:
+🌙 Kita bermimpi hampir setiap malam. Tidur berputar dalam siklus ±90 menit, dan mimpi paling jelas muncul di fase REM (Rapid Eye Movement), 4–6 kali semalam
+🔬 Tahun 1957, Dement & Kleitman membangunkan orang yang sedang tidur. Saat dibangunkan di fase REM, ±8 dari 10 kali mereka bisa menceritakan mimpinya (152 dari 191 kali). Jadi mimpinya ada, hanya tidak tersimpan
+🧪 Penyebab 1: saat REM, kadar noradrenalin (zat yang membantu otak menyimpan ingatan) sangat rendah. Ini masih dugaan ilmuwan
+🧠 Penyebab 2: hipokampus, bagian otak yang memindahkan ingatan baru ke penyimpanan jangka panjang, diduga termasuk yang paling telat bangun. Mimpi cuma mampir di ingatan jangka pendek, lalu hilang
+🧽 Penyebab 3: tahun 2019, peneliti dari Jepang dan Amerika menemukan sel saraf MCH yang aktif saat tidur REM dan membantu otak melupakan informasi baru yang mungkin tidak penting. Penelitian ini pada tikus, belum dibuktikan pada manusia
+⏰ Orang yang sering ingat mimpi ternyata lebih sering terbangun sebentar di malam hari (penelitian di Prancis, 2014). Saat terbangun itulah mimpi sempat disimpan
+✍️ Tips: begitu bangun, jangan langsung pegang ponsel. Diam sebentar, ingat-ingat mimpinya, lalu catat
+
+Sumber:
+- Dement W, Kleitman N. The relation of eye movements during sleep to dream activity. J Exp Psychol 1957;53(5):339–346
+- Izawa S, dkk. REM sleep–active MCH neurons are involved in forgetting hippocampus-dependent memories. Science 2019;365:1308–1313
+- NIH, "REM sleep may help the brain forget" (2019)
+- Eichenlaub JB, dkk. Brain reactivity differentiates subjects with high and low dream recall frequencies during both sleep and wakefulness. Cereb Cortex 2014
+- Eichenlaub JB, dkk. Resting brain activity varies with dream recall frequency between subjects. Neuropsychopharmacology 2014
+- Live Science, "Why Can't We Remember Our Dreams?"
+
+Catatan: ilustrasi disederhanakan. Sebagian penjelasan (noradrenalin dan hipokampus) masih berupa dugaan ilmuwan, dan penelitian sel MCH dilakukan pada tikus. Video ini untuk edukasi, bukan pengganti saran dokter. Kalau sering mimpi buruk atau tidurmu terganggu, konsultasikan ke dokter.
+
+Punya pertanyaan "kok bisa gitu ya?" lainnya? Tulis di komentar!
+
+#shorts #mimpi #tidur #otak #sains #faktaunik #edukasi #psikologi #ohgitutoh
